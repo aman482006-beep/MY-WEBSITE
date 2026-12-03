@@ -128,6 +128,14 @@ function FinanceRoastRoomArtwork() {
 }
 
 export function ProjectShowcase() {
+  const [activeFilter, setActiveFilter] = useState<"all" | "productivity" | "finance-ai" | "quant">("all");
+  const filters = [
+    { value: "all", label: "All projects" },
+    { value: "productivity", label: "Productivity" },
+    { value: "finance-ai", label: "Finance & AI" },
+    { value: "quant", label: "Quant research" },
+  ] as const;
+  const visibleCount = activeFilter === "all" ? 5 : activeFilter === "finance-ai" ? 3 : 1;
   return (
     <section className="aj-section aj-projects-section" id="projects" aria-labelledby="projects-heading">
       <div className="aj-container">
@@ -140,8 +148,16 @@ export function ProjectShowcase() {
           <a className="aj-text-link" href="https://github.com/aman482006-beep" target="_blank" rel="noopener noreferrer">Browse GitHub <span aria-hidden="true">↗</span></a>
         </div>
 
-        <div className="aj-project-grid">
-          <article className="aj-project-card aj-project-card-fokus">
+        <div className="aj-project-filters" role="group" aria-label="Filter projects">
+          {filters.map((filter) => (
+            <button key={filter.value} type="button" className={activeFilter === filter.value ? "is-active" : ""} aria-pressed={activeFilter === filter.value} onClick={() => setActiveFilter(filter.value)}>
+              {filter.label}
+            </button>
+          ))}
+          <span aria-live="polite">{visibleCount} {visibleCount === 1 ? "project" : "projects"}</span>
+        </div>
+        <div className={"aj-project-grid" + (activeFilter === "all" ? "" : " filter-" + activeFilter)}>
+          <article className="aj-project-card aj-project-card-fokus" data-category="productivity">
             <FokusGallery />
             <div className="aj-project-card-content">
               <div className="aj-project-card-meta"><span>Product · Windows app · Available</span><span>01</span></div>
@@ -157,7 +173,7 @@ export function ProjectShowcase() {
             </div>
           </article>
 
-          <article className="aj-project-card">
+          <article className="aj-project-card" data-category="finance-ai">
             <FinanceRoastRoomArtwork />
             <div className="aj-project-card-content">
               <div className="aj-project-card-meta"><span>Finance × AI · Open-source tool</span><span>02</span></div>
@@ -172,7 +188,7 @@ export function ProjectShowcase() {
             </div>
           </article>
 
-          <article className="aj-project-card">
+          <article className="aj-project-card" data-category="finance-ai">
             <ProjectArtwork kind="finance" />
             <div className="aj-project-card-content">
               <div className="aj-project-card-meta"><span>Fintech · In development</span><span>03</span></div>
@@ -184,7 +200,7 @@ export function ProjectShowcase() {
             </div>
           </article>
 
-          <article className="aj-project-card">
+          <article className="aj-project-card" data-category="finance-ai">
             <ProjectArtwork kind="model" />
             <div className="aj-project-card-content">
               <div className="aj-project-card-meta"><span>Finance × AI · In development</span><span>04</span></div>
@@ -196,7 +212,7 @@ export function ProjectShowcase() {
             </div>
           </article>
 
-          <article className="aj-project-card">
+          <article className="aj-project-card" data-category="quant">
             <ProjectArtwork kind="quant" />
             <div className="aj-project-card-content">
               <div className="aj-project-card-meta"><span>Quant · Research prototype</span><span>05</span></div>
