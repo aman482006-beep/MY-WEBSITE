@@ -1,20 +1,16 @@
 import { hasResumePdf, resumePdfPath } from "@/data/profile";
 
+const resumeRequestHref = "mailto:jain.aman3789@gmail.com?subject=Request%20for%20Aman%20Jain%27s%20resume&body=Hi%20Aman%2C%0A%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20request%20your%20latest%20resume.%0A%0AThanks.";
+
 export function ResumeDownload({ compact = false }: { compact?: boolean }) {
   const available = hasResumePdf();
-
   return (
     <div className={compact ? "aj-resume-cta aj-resume-cta-compact" : "aj-resume-cta"}>
       {available ? (
-        <a className="aj-button aj-button-primary" href={resumePdfPath} download>
-          Download résumé (PDF) <span aria-hidden="true">↓</span>
-        </a>
+        <a className="aj-button aj-button-primary" href={resumePdfPath} download>Download résumé (PDF) <span aria-hidden="true">↓</span></a>
       ) : (
-        <span className="aj-button aj-button-outline aj-resume-disabled" aria-disabled="true" title="Add public/Aman-Jain-Resume.pdf to enable this download">
-          Download résumé (PDF) <span aria-hidden="true">↗</span>
-        </span>
+        <a className="aj-button aj-button-primary" href={resumeRequestHref}>Request résumé <span aria-hidden="true">↗</span></a>
       )}
-      {!available && <p className="aj-resume-note">TODO(Aman): Add the current PDF at <code>public/Aman-Jain-Resume.pdf</code> to enable downloads.</p>}
     </div>
   );
 }
