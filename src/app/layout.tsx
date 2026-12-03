@@ -39,21 +39,21 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   metadataBase: new URL("https://amanmalu.me"),
   title: {
-    default: "Aman Jain — Student Portfolio | Finance & Analytics",
-    template: "%s | Aman Jain",
+    default: "Rahul Dua — Student Portfolio | Finance & Analytics",
+    template: "%s | Rahul Dua",
   },
-  description: "Aman Jain is a BBA Finance & Marketing Analytics student at CHRIST University, sharing education, internships, projects, skills and learning across finance, analytics and technology.",
+  description: "Rahul Dua is a BBA Finance & Marketing Analytics student at CHRIST University, sharing education, internships, projects, skills and learning across finance, analytics and technology.",
   alternates: { canonical: "/" },
   twitter: {
     card: "summary_large_image",
-    title: "Aman Jain — Student Portfolio | Finance & Analytics",
+    title: "Rahul Dua — Student Portfolio | Finance & Analytics",
     description: "BBA Finance & Marketing Analytics student at CHRIST University. Explore my education, internships, projects and work.",
   },
   openGraph: {
-    title: "Aman Jain — Student Portfolio | Finance & Analytics",
+    title: "Rahul Dua — Student Portfolio | Finance & Analytics",
     description: "BBA Finance & Marketing Analytics student at CHRIST University. Explore my education, internships, projects and work.",
     url: "https://amanmalu.me",
-    siteName: "Aman Jain Portfolio",
+    siteName: "Rahul Dua Portfolio",
     type: "website",
   },
 };
@@ -70,7 +70,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              name: "Aman Jain",
+              name: "Rahul Dua",
               url: "https://amanmalu.me",
               jobTitle: "Finance & technology creator",
               alumniOf: {
