@@ -135,9 +135,9 @@ export function Navbar() {
   return (
     <header ref={headerRef} className={"aj-site-header" + (scrolled ? " is-scrolled" : "")}>
       <nav className="aj-nav aj-container" aria-label="Main navigation">
-        <Link href="/" className="aj-brand" aria-label="Aman Jain — Home" onClick={closeMenu}>
-          <span className="aj-brand-monogram">AJ<span>.</span></span>
-          <span className="aj-brand-name">AMAN JAIN</span>
+        <Link href="/" className="aj-brand" aria-label="Rahul Dua — Home" onClick={closeMenu}>
+          <span className="aj-brand-monogram">RD<span>.</span></span>
+          <span className="aj-brand-name">RAHUL DUA</span>
         </Link>
 
         <div
