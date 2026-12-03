@@ -4,10 +4,11 @@ This repository is the GitHub Pages copy of [amanmalu.me](https://amanmalu.me), 
 
 ## Pages
 
-- `/` — Portrait-led introduction, Finance / Build / Create pillars, Fokus feature, finance-work section, creator preview, recruiter overview and contact.
+- `/` — Student-first introduction, education, internships, selected projects, skills, credentials, creator work and contact.
 - `/work/` — Fokus case study, core feature list, technology stack, explicit screenshot placeholders and selected finance work.
 - `/creator/` — Creator pillars and YouTube feed / channel fallback.
-- `/recruiters/` — Education, internships, CFA candidate status, skills, selected qualifications and résumé action.
+- `/recruiters/` — Student profile with education, internship history, CFA / NISM credentials, skills, selected work and résumé request / download action.
+- `/lab/` — The interactive Curiosity Lab, moved off the homepage so the student portfolio stays focused.
 - `/resources/` — Planned finance toolkits, CFA study systems, creator workflows and resource-request email draft.
 - `/contact/` — Accessible contact page with inquiry categories, email copy action and social links.
 
