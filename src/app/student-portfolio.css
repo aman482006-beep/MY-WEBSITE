@@ -108,3 +108,20 @@
   .aj-student-interest-card { min-height:0; }
 }
 @media (prefers-reduced-motion:reduce) { .aj-student-project-card { transition:none !important; } .aj-student-project-card:hover { transform:none; } }
+
+
+/* Project filters: keyboard-friendly controls using the portfolio's existing pill language. */
+.aj-project-filters { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 15px; }
+.aj-project-filters button { min-height:38px; padding:0 13px; border:1.5px solid var(--aj-ink); border-radius:999px; background:var(--aj-card); box-shadow:2px 2px 0 var(--aj-ink); color:var(--aj-ink); cursor:pointer; font-size:12px; font-weight:800; transition:transform 180ms var(--aj-ease),background 180ms ease,box-shadow 180ms ease; }
+.aj-project-filters button:hover { transform:translateY(-1px); box-shadow:3px 3px 0 var(--aj-ink); }
+.aj-project-filters button.is-active { background:var(--aj-yellow); box-shadow:3px 3px 0 var(--aj-ink); }
+.aj-project-filters button:focus-visible { outline:3px solid var(--aj-orange); outline-offset:3px; }
+.aj-project-filters > span { margin-left:auto; color:var(--aj-muted); font-size:12px; font-weight:750; }
+.aj-project-grid.filter-productivity > .aj-project-card:not([data-category="productivity"]),
+.aj-project-grid.filter-finance-ai > .aj-project-card:not([data-category="finance-ai"]),
+.aj-project-grid.filter-quant > .aj-project-card:not([data-category="quant"]) { display:none; }
+@media (max-width:700px) {
+  .aj-project-filters { gap:7px; }
+  .aj-project-filters button { min-height:36px; padding-inline:11px; }
+  .aj-project-filters > span { width:100%; margin:3px 0 0; }
+}
