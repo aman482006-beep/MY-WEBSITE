@@ -24,7 +24,7 @@ export function StudentPortfolioHome() {
         <div className="aj-container aj-hero-grid">
           <div className="aj-hero-copy">
             <p className="aj-eyebrow"><span /> STUDENT PORTFOLIO · FINANCE · ANALYTICS · TECHNOLOGY</p>
-            <h1>I’m Aman Jain.<br /><em>Learning by doing.</em><br />Building as I go.</h1>
+            <h1>I’m Rahul Dua.<br /><em>Learning by doing.</em><br />Building as I go.</h1>
             <p className="aj-lede">{studentProfile.introduction} I’m currently studying {studentProfile.programme} at {studentProfile.institution}.</p>
             <div className="aj-student-hero-meta" aria-label="Student details">
               <span>{studentProfile.studyPeriod}</span><span>{studentProfile.location}</span><span>Finance &amp; Analytics</span>
@@ -38,12 +38,12 @@ export function StudentPortfolioHome() {
               {socials.map((social) => <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer"><span className="aj-social-mark"><SocialIcon name={social.icon} /></span><span>{social.label}</span></a>)}
             </div>
           </div>
-          <div className="aj-hero-visual" aria-label="A portrait of Aman Jain">
+          <div className="aj-hero-visual" aria-label="A portrait of Rahul Dua">
             <div className="aj-orbit aj-orbit-one" /><div className="aj-orbit aj-orbit-two" />
             <div className="aj-note aj-note-left">Finance<br />Analytics<br />Technology<br />Curiosity…<span aria-hidden="true">↘</span></div>
             <div className="aj-note aj-note-right">Learn it.<br />Try it.<br />Share it. ✳</div>
             <div className="aj-photo-backdrop" />
-            <div className="aj-photo-frame"><Image src={profileImageSrc} alt="Portrait of Aman Jain" fill priority sizes="(max-width: 900px) 78vw, 440px" className="aj-profile-image" /></div>
+            <div className="aj-photo-frame"><Image src={profileImageSrc} alt="Portrait of Rahul Dua" fill priority sizes="(max-width: 900px) 78vw, 440px" className="aj-profile-image" /></div>
             <div className="aj-note aj-currently-note" aria-label="Student portfolio snapshot"><strong>RIGHT NOW</strong><span>Undergraduate student</span><span>Finance + analytics</span><span>Building practical work</span></div>
             <span className="aj-spark aj-spark-one" aria-hidden="true">〰</span><span className="aj-spark aj-spark-two" aria-hidden="true">✳</span>
           </div>
@@ -154,7 +154,7 @@ export function StudentPortfolioHome() {
       <section className="aj-section aj-contact-section aj-student-contact" id="contact">
         <div className="aj-container aj-contact-grid">
           <div className="aj-contact-intro"><p className="aj-eyebrow aj-eyebrow-accent">CONTACT</p><h2>Have an opportunity or an interesting problem?</h2><p>I’m open to conversations about internships, projects, collaborations and ideas worth exploring.</p></div>
-          <div className="aj-contact-action aj-contact-action-home"><span className="aj-paper-plane" aria-hidden="true">↗</span><a href="mailto:jain.aman3789@gmail.com?subject=Hello%20Aman%20%E2%80%94%20from%20your%20portfolio" className="aj-button aj-button-primary">Get in touch <span aria-hidden="true">→</span></a></div>
+          <div className="aj-contact-action aj-contact-action-home"><span className="aj-paper-plane" aria-hidden="true">↗</span><a href="mailto:jain.aman3789@gmail.com?subject=Hello%20Rahul%20%E2%80%94%20from%20your%20portfolio" className="aj-button aj-button-primary">Get in touch <span aria-hidden="true">→</span></a></div>
           <div className="aj-contact-details"><a href="mailto:jain.aman3789@gmail.com" className="aj-contact-detail"><span aria-hidden="true">✉</span> jain.aman3789@gmail.com</a><p className="aj-contact-detail"><span aria-hidden="true">⌖</span> {studentProfile.location}</p><p className="aj-contact-note">{studentProfile.currentFocus}</p></div>
         </div>
       </section>
