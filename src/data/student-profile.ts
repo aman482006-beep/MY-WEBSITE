@@ -1,5 +1,5 @@
 export const studentProfile = {
-  name: "Aman Jain",
+  name: "Rahul Dua",
   programme: "BBA (Finance & Marketing Analytics)",
   institution: "CHRIST (Deemed to be University)",
   studyPeriod: "2024–2027",
