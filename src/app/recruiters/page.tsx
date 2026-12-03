@@ -5,7 +5,7 @@ import { studentProfile } from "@/data/student-profile";
 
 export const metadata: Metadata = {
   title: "Student Profile & Résumé",
-  description: "Education, internships, selected credentials and skills for Aman Jain, BBA Finance & Marketing Analytics student.",
+  description: "Education, internships, selected credentials and skills for Rahul Dua, BBA Finance & Marketing Analytics student.",
   alternates: { canonical: "/recruiters" },
 };
 
@@ -15,7 +15,7 @@ export default function RecruitersPage() {
       <div className="aj-container">
         <header className="aj-inner-heading aj-student-resume-hero">
           <p className="aj-eyebrow aj-eyebrow-accent">STUDENT PROFILE · RÉSUMÉ</p>
-          <h1>Aman Jain</h1>
+          <h1>Rahul Dua</h1>
           <p>{studentProfile.programme} student at {studentProfile.institution}, graduating in {studentProfile.studyPeriod.slice(-4)}. I’m interested in finance, analytics and technology, and enjoy applying what I learn through internships, practical projects and communication.</p>
           <p className="aj-currently-line"><strong>Current focus:</strong> {studentProfile.currentFocus}</p>
           <div className="aj-student-resume-actions">
