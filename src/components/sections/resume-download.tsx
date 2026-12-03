@@ -4,10 +4,11 @@ const resumeRequestHref = "mailto:jain.aman3789@gmail.com?subject=Request%20for%
 
 export function ResumeDownload({ compact = false }: { compact?: boolean }) {
   const available = hasResumePdf();
+  const resumeHref = (process.env.NEXT_PUBLIC_BASE_PATH || "") + resumePdfPath;
   return (
     <div className={compact ? "aj-resume-cta aj-resume-cta-compact" : "aj-resume-cta"}>
       {available ? (
-        <a className="aj-button aj-button-primary" href={resumePdfPath} download>Download résumé (PDF) <span aria-hidden="true">↓</span></a>
+        <a className="aj-button aj-button-primary" href={resumeHref} download>Download résumé (PDF) <span aria-hidden="true">↓</span></a>
       ) : (
         <a className="aj-button aj-button-primary" href={resumeRequestHref}>Request résumé <span aria-hidden="true">↗</span></a>
       )}
