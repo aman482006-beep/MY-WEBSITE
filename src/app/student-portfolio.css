@@ -1,0 +1,110 @@
+/* Student portfolio layer — builds on the existing Paper Pop tokens and components. */
+.aj-student-hero { padding-top: 100px; }
+.aj-student-hero .aj-hero-grid { min-height: 390px; }
+.aj-student-hero .aj-hero h1 { max-width: 720px; }
+.aj-student-hero-meta { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.aj-student-hero-meta span { display:inline-flex; align-items:center; min-height:29px; padding:5px 10px; border:1px solid rgba(32,35,43,.2); border-radius:999px; background:rgba(255,254,251,.78); color:var(--aj-ink); font-size:12px; font-weight:750; }
+.aj-student-hero .aj-hero-actions { align-items:center; }
+.aj-student-hero .aj-resume-cta-compact { flex-direction:row; }
+.aj-student-snapshot { padding-top:12px; padding-bottom:32px; }
+.aj-student-fact-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.aj-student-fact { display:flex; flex-direction:column; justify-content:space-between; gap:14px; min-height:104px; padding:15px 17px; border:1.5px solid var(--aj-ink); border-radius:15px; box-shadow:3px 3px 0 var(--aj-ink); }
+.aj-student-fact > span,.aj-student-card-kicker { color:#5D6068; font-size:10px; font-weight:850; letter-spacing:.13em; line-height:1.4; }
+.aj-student-fact > strong { max-width:280px; font-size:14px; font-weight:800; line-height:1.4; }
+.aj-student-fact-yellow { background:var(--aj-yellow-soft); } .aj-student-fact-blue { background:var(--aj-sky-soft); } .aj-student-fact-pink { background:var(--aj-pink-soft); } .aj-student-fact-white { background:var(--aj-card); }
+.aj-student-experience { padding-top:20px; }
+.aj-student-experience-grid { display:grid; grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr); gap:16px; align-items:stretch; }
+.aj-student-education-card,.aj-student-timeline,.aj-student-skill-card,.aj-student-credentials-card { border:1.5px solid var(--aj-ink); border-radius:17px; box-shadow:4px 4px 0 var(--aj-ink); background:var(--aj-card); }
+.aj-student-education-card { position:relative; display:flex; flex-direction:column; align-items:flex-start; padding:22px; overflow:hidden; background:var(--aj-sky); }
+.aj-student-education-icon { display:grid; place-items:center; width:48px; height:48px; margin:27px 0 14px; border:1.5px solid var(--aj-ink); border-radius:14px; background:var(--aj-yellow); font-size:25px; box-shadow:2px 2px 0 var(--aj-ink); }
+.aj-student-education-card h3 { margin:0; max-width:360px; font-family:var(--font-display); font-size:clamp(25px,2.6vw,32px); font-weight:600; letter-spacing:-.04em; line-height:1.05; }
+.aj-student-organisation { margin:9px 0 0; font-size:14px; font-weight:800; line-height:1.5; }
+.aj-student-card-meta { display:flex; flex-wrap:wrap; gap:7px; margin-top:17px; }
+.aj-student-card-meta span { padding:6px 9px; border:1px solid rgba(32,35,43,.28); border-radius:999px; background:rgba(255,254,251,.5); font-size:11px; font-weight:750; }
+.aj-student-education-note { margin:auto 0 0; padding-top:22px; color:#41454E; font-size:13px; }
+.aj-student-timeline { padding:18px 20px 6px; }
+.aj-student-timeline-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:13px; border-bottom:1px solid var(--aj-line); }
+.aj-student-timeline-count { color:var(--aj-orange-dark); font-size:10px; font-weight:850; letter-spacing:.1em; }
+.aj-student-timeline-item { position:relative; display:grid; grid-template-columns:12px minmax(0,1fr) auto; gap:12px; padding:17px 0; border-bottom:1px solid #F0E9E0; }
+.aj-student-timeline-item:last-child { border-bottom:0; }
+.aj-student-timeline-dot { width:9px; height:9px; margin-top:6px; border:2px solid var(--aj-ink); border-radius:50%; background:var(--aj-yellow); }
+.aj-student-timeline-main { min-width:0; }
+.aj-student-timeline-top { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:5px 12px; }
+.aj-student-timeline-top h3 { margin:0; font-size:15px; font-weight:850; }
+.aj-student-timeline-top > span { color:var(--aj-muted); font-size:11px; font-weight:750; }
+.aj-student-role { margin:3px 0 4px !important; color:var(--aj-orange-dark) !important; font-size:12px !important; font-weight:800; }
+.aj-student-timeline-main > p:last-child { margin:0; color:var(--aj-muted); font-size:12px; line-height:1.5; }
+.aj-student-entry-number { color:#A7A09A; font-family:var(--font-display); font-size:16px; }
+.aj-student-projects,.aj-student-skills,.aj-student-interests { padding-top:27px; }
+.aj-student-project-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:17px; }
+.aj-student-project-card { overflow:hidden; border:1.5px solid var(--aj-ink); border-radius:17px; background:var(--aj-card); box-shadow:4px 4px 0 var(--aj-ink); transition:transform 220ms var(--aj-ease),box-shadow 220ms ease; }
+.aj-student-project-card:hover { transform:translate(-2px,-3px); box-shadow:6px 7px 0 var(--aj-ink); }
+.aj-student-project-art { position:relative; min-height:210px; display:grid; place-items:center; overflow:hidden; padding:15px; background:var(--aj-sky-soft); }
+.aj-student-project-card:nth-child(2) .aj-student-project-art { background:var(--aj-yellow-soft); }
+.aj-student-project-art img { object-fit:contain; padding:15px; }
+.aj-student-project-art > span { position:absolute; left:14px; bottom:13px; z-index:1; padding:6px 9px; border:1px solid var(--aj-ink); border-radius:999px; background:var(--aj-card); font-size:10px; font-weight:850; letter-spacing:.04em; }
+.aj-student-project-copy { display:flex; flex-direction:column; align-items:flex-start; padding:19px 20px 20px; }
+.aj-student-project-top { display:flex; width:100%; justify-content:space-between; gap:10px; color:var(--aj-orange-dark); font-size:10px; font-weight:850; letter-spacing:.1em; }
+.aj-student-project-copy h3 { margin:10px 0 5px; font-family:var(--font-display); font-size:29px; font-weight:600; letter-spacing:-.04em; }
+.aj-student-project-copy > p { margin:0 0 14px; max-width:610px; color:var(--aj-muted); font-size:14px; line-height:1.6; }
+.aj-student-project-copy .aj-project-tags { margin-top:auto; }
+.aj-student-project-copy > a { display:inline-flex; align-items:center; gap:8px; min-height:42px; margin-top:15px; color:var(--aj-ink); font-size:13px; font-weight:850; text-decoration:none; }
+.aj-student-project-copy > a span { color:var(--aj-orange); font-size:18px; }
+.aj-student-project-copy > a:hover { color:var(--aj-orange-dark); }
+.aj-student-skills-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+.aj-student-skill-card,.aj-student-credentials-card { padding:18px 19px; }
+.aj-student-skill-card:nth-child(1) { background:#FFF8D9; } .aj-student-skill-card:nth-child(2) { background:#F0FAFC; } .aj-student-skill-card:nth-child(3) { background:#FCECF1; }
+.aj-student-skill-tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:17px; }
+.aj-student-skill-tags span { padding:7px 10px; border:1px solid rgba(32,35,43,.3); border-radius:999px; background:rgba(255,254,251,.65); font-size:12px; font-weight:750; }
+.aj-student-credential-list { display:grid; gap:11px; margin-top:14px; }
+.aj-student-credential { display:flex; align-items:flex-start; gap:10px; }
+.aj-student-credential > span { display:grid; place-items:center; width:22px; height:22px; flex:0 0 22px; border:1px solid var(--aj-ink); border-radius:50%; background:var(--aj-yellow); font-size:12px; font-weight:900; }
+.aj-student-credential strong,.aj-student-credential small { display:block; } .aj-student-credential strong { font-size:13px; } .aj-student-credential small { margin-top:2px; color:var(--aj-muted); font-size:12px; line-height:1.4; }
+.aj-student-accuracy-note { margin:12px 0 0; color:var(--aj-muted); font-size:12px; line-height:1.5; }
+.aj-student-interest-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.aj-student-interest-card { min-height:190px; padding:20px; border:1.5px solid var(--aj-ink); border-radius:17px; box-shadow:4px 4px 0 var(--aj-ink); }
+.aj-student-interest-peach { background:var(--aj-pink); } .aj-student-interest-blue { background:var(--aj-sky); }
+.aj-student-interest-card h3 { max-width:470px; margin:16px 0 7px; font-family:var(--font-display); font-size:27px; font-weight:600; letter-spacing:-.035em; line-height:1.08; }
+.aj-student-interest-card p { max-width:540px; margin:0; color:#41454E; font-size:13px; line-height:1.6; }
+.aj-student-interest-card a { display:inline-flex; gap:8px; align-items:center; margin-top:17px; font-size:13px; font-weight:850; text-decoration:none; }
+.aj-student-interest-card a:hover { color:var(--aj-orange-dark); }
+.aj-student-contact { padding-top:36px; }
+.aj-student-resume-hero { max-width:920px; }
+.aj-student-resume-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; margin-top:22px; }
+.aj-student-resume-panel { padding:22px; border:1.5px solid var(--aj-ink); border-radius:17px; background:var(--aj-card); box-shadow:4px 4px 0 var(--aj-ink); }
+.aj-student-resume-panel h2 { margin:0 0 16px; font-family:var(--font-display); font-size:28px; font-weight:600; letter-spacing:-.04em; }
+.aj-student-resume-panel .aj-student-timeline-item { grid-template-columns:12px minmax(0,1fr); }
+.aj-student-resume-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:18px; }
+.aj-student-resume-footnote { margin:14px 0 0; color:var(--aj-muted); font-size:12px; line-height:1.55; }
+.aj-student-resume-fullwidth { grid-column:1 / -1; }
+.aj-student-resume-skill-columns { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.aj-student-resume-skill-columns article { padding:14px; border-radius:12px; background:var(--aj-paper-alt); }
+.aj-student-resume-skill-columns h3 { margin:0; font-size:13px; }
+.aj-student-resume-skill-columns p { margin:7px 0 0; color:var(--aj-muted); font-size:12px; line-height:1.55; }
+@media (max-width:900px) {
+  .aj-student-hero .aj-hero-grid { grid-template-columns:minmax(0,1fr) minmax(280px,.8fr); gap:20px; }
+  .aj-student-fact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .aj-student-experience-grid { grid-template-columns:1fr; }
+  .aj-student-education-card { min-height:260px; }
+}
+@media (max-width:700px) {
+  .aj-student-hero { padding-top:88px; }
+  .aj-student-hero .aj-hero-grid { grid-template-columns:1fr; gap:8px; }
+  .aj-student-hero .aj-hero-visual { min-height:300px; margin:0 auto; width:min(100%,430px); }
+  .aj-student-hero .aj-photo-frame { width:min(70%,300px); height:270px; }
+  .aj-student-hero .aj-note-left { left:0; top:22px; }
+  .aj-student-hero .aj-note-right { right:0; top:74px; }
+  .aj-student-hero .aj-currently-note { right:0; bottom:0; }
+  .aj-student-fact-grid,.aj-student-project-grid,.aj-student-skills-grid,.aj-student-interest-grid,.aj-student-resume-grid { grid-template-columns:1fr; }
+  .aj-student-fact { min-height:86px; }
+  .aj-student-project-art { min-height:185px; }
+  .aj-student-project-copy h3 { font-size:26px; }
+  .aj-student-timeline { padding-inline:14px; }
+  .aj-student-timeline-item { gap:8px; }
+  .aj-student-timeline-top { flex-direction:column; align-items:flex-start; }
+  .aj-student-entry-number { font-size:13px; }
+  .aj-student-resume-fullwidth { grid-column:auto; }
+  .aj-student-resume-skill-columns { grid-template-columns:1fr; }
+  .aj-student-interest-card { min-height:0; }
+}
+@media (prefers-reduced-motion:reduce) { .aj-student-project-card { transition:none !important; } .aj-student-project-card:hover { transform:none; } }
