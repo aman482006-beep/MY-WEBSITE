@@ -6,11 +6,11 @@ import { usePathname } from "next/navigation";
 
 const navLinks = [
   { label: "Home", href: "/" },
-  { label: "My Story", href: "/story" },
-  { label: "What I’ve Built", href: "/projects" },
+  { label: "About", href: "/story" },
+  { label: "Experience", href: "/#experience" },
+  { label: "Projects", href: "/projects" },
   { label: "Creator", href: "/creator" },
-  { label: "Recruiters", href: "/recruiters" },
-  { label: "Resources", href: "/resources" },
+  { label: "Résumé", href: "/recruiters" },
   { label: "Contact", href: "/contact" },
 ];
 
