@@ -5,7 +5,7 @@ import { ResumeDownload } from "@/components/sections/resume-download";
 import { SocialIcon, type SocialIconName } from "@/components/layout/social-icon";
 import { studentProfile } from "@/data/student-profile";
 
-const profileImageSrc = process.env.GITHUB_ACTIONS === "true" ? "/MY-WEBSITE/aman-profile-4k.avif" : "/aman-profile.webp";
+const profileImageSrc = (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/aman-profile.webp";
 const socials: { label: string; href: string; icon: SocialIconName }[] = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/amanmalu/", icon: "linkedin" },
   { label: "GitHub", href: "https://github.com/aman482006-beep", icon: "github" },
