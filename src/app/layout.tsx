@@ -39,19 +39,19 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   metadataBase: new URL("https://amanmalu.me"),
   title: {
-    default: "Aman Jain — Finance × Technology × Communication",
+    default: "Aman Jain — Student Portfolio | Finance & Analytics",
     template: "%s | Aman Jain",
   },
-  description: "Aman Jain explores finance rabbit holes, AI experiments and educational content—nerdy ideas made useful, with a little tadka.",
+  description: "Aman Jain is a BBA Finance & Marketing Analytics student at CHRIST University, sharing education, internships, projects, skills and learning across finance, analytics and technology.",
   alternates: { canonical: "/" },
   twitter: {
     card: "summary_large_image",
-    title: "Aman Jain — Finance × Technology × Communication",
-    description: "Finance rabbit holes, AI experiments and nerdy ideas made less boring—with a little tadka.",
+    title: "Aman Jain — Student Portfolio | Finance & Analytics",
+    description: "BBA Finance & Marketing Analytics student at CHRIST University. Explore my education, internships, projects and work.",
   },
   openGraph: {
-    title: "Aman Jain — Finance × Technology × Communication",
-    description: "Finance rabbit holes, AI experiments and nerdy ideas made less boring—with a little tadka.",
+    title: "Aman Jain — Student Portfolio | Finance & Analytics",
+    description: "BBA Finance & Marketing Analytics student at CHRIST University. Explore my education, internships, projects and work.",
     url: "https://amanmalu.me",
     siteName: "Aman Jain Portfolio",
     type: "website",
