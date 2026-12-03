@@ -112,7 +112,7 @@
 
 /* Project filters: keyboard-friendly controls using the portfolio's existing pill language. */
 .aj-project-filters { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 15px; }
-.aj-project-filters button { min-height:38px; padding:0 13px; border:1.5px solid var(--aj-ink); border-radius:999px; background:var(--aj-card); box-shadow:2px 2px 0 var(--aj-ink); color:var(--aj-ink); cursor:pointer; font-size:12px; font-weight:800; transition:transform 180ms var(--aj-ease),background 180ms ease,box-shadow 180ms ease; }
+.aj-project-filters button { min-height:44px; padding:0 13px; border:1.5px solid var(--aj-ink); border-radius:999px; background:var(--aj-card); box-shadow:2px 2px 0 var(--aj-ink); color:var(--aj-ink); cursor:pointer; font-size:12px; font-weight:800; transition:transform 180ms var(--aj-ease),background 180ms ease,box-shadow 180ms ease; }
 .aj-project-filters button:hover { transform:translateY(-1px); box-shadow:3px 3px 0 var(--aj-ink); }
 .aj-project-filters button.is-active { background:var(--aj-yellow); box-shadow:3px 3px 0 var(--aj-ink); }
 .aj-project-filters button:focus-visible { outline:3px solid var(--aj-orange); outline-offset:3px; }
@@ -122,6 +122,145 @@
 .aj-project-grid.filter-quant > .aj-project-card:not([data-category="quant"]) { display:none; }
 @media (max-width:700px) {
   .aj-project-filters { gap:7px; }
-  .aj-project-filters button { min-height:36px; padding-inline:11px; }
+  .aj-project-filters button { min-height:44px; padding-inline:11px; }
   .aj-project-filters > span { width:100%; margin:3px 0 0; }
+}
+
+
+/* Mobile/tablet refinement — keep Paper Pop intact while giving the longer
+   student navigation and content room to breathe on touch-first screens. */
+@media (max-width: 980px) {
+  .aj-site-header { height: 68px; }
+  .aj-nav-cta { display: none; }
+  .aj-menu-toggle { display: flex; flex: 0 0 44px; }
+  .aj-nav-links {
+    position: absolute;
+    z-index: 501;
+    top: 67px;
+    inset-inline: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 3px;
+    max-height: calc(100vh - 68px);
+    max-height: calc(100dvh - 68px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px 17px 18px;
+    border: 1.5px solid var(--aj-ink);
+    border-top: 0;
+    border-radius: 0 0 16px 16px;
+    background: rgba(255, 252, 247, .99);
+    box-shadow: 4px 4px 0 var(--aj-ink);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity .18s ease, transform .18s var(--aj-ease), visibility .18s;
+    touch-action: pan-y;
+  }
+  .aj-nav-links.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .aj-nav-links > a {
+    display: flex;
+    min-height: 46px;
+    align-items: center;
+    padding: 11px 14px;
+    border-radius: 9px;
+    font-size: 14px;
+  }
+  .aj-nav-links > a.is-active::after { display: none; }
+  .aj-nav-links > a.is-active { border: 1px solid var(--aj-ink); background: var(--aj-yellow); }
+  .aj-nav-links > .aj-mobile-cta { display: flex; margin-top: 6px; }
+  .aj-mobile-cta {
+    justify-content: center;
+    border: 1.5px solid var(--aj-ink);
+    background: var(--aj-yellow);
+    color: var(--aj-ink);
+    box-shadow: 2px 2px 0 var(--aj-ink);
+  }
+  .aj-student-hero .aj-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, .8fr);
+    gap: 20px;
+  }
+  .aj-student-hero h1 {
+    font-size: clamp(40px, 5vw, 55px);
+    line-height: 1.02;
+  }
+}
+
+@media (max-width: 700px) {
+  .aj-site-header { height: 65px; }
+  .aj-nav-links { top: 64px; max-height: calc(100vh - 65px); max-height: calc(100dvh - 65px); }
+  .aj-student-hero { padding-top: 86px; }
+  .aj-student-hero .aj-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .aj-student-hero h1 { font-size: clamp(37px, 9vw, 51px); line-height: 1.02; }
+  .aj-student-hero .aj-lede { max-width: 58ch; }
+  .aj-student-hero .aj-hero-visual {
+    min-height: 292px;
+    width: min(100%, 430px);
+    margin: 3px auto 0;
+  }
+  .aj-student-hero .aj-photo-frame {
+    width: min(70%, 292px);
+    height: 260px;
+  }
+  .aj-student-hero .aj-note-left { left: 0; top: 18px; }
+  .aj-student-hero .aj-note-right { right: 0; top: 68px; }
+  .aj-student-hero .aj-currently-note { right: 0; bottom: 2px; }
+  .aj-student-hero .aj-hero-actions { align-items: stretch; }
+  .aj-student-hero .aj-hero-actions > .aj-button,
+  .aj-student-hero .aj-hero-actions > .aj-resume-cta {
+    flex: 1 1 100%;
+  }
+  .aj-student-hero .aj-resume-cta-compact .aj-button { width: 100%; }
+  .aj-student-fact-grid,
+  .aj-student-project-grid,
+  .aj-student-skills-grid,
+  .aj-student-interest-grid,
+  .aj-student-resume-grid { grid-template-columns: minmax(0, 1fr); }
+  .aj-student-experience-grid { grid-template-columns: minmax(0, 1fr); }
+  .aj-student-education-card { min-height: 235px; }
+  .aj-student-timeline-heading { align-items: flex-start; flex-wrap: wrap; }
+  .aj-student-timeline-top { align-items: flex-start; }
+  .aj-student-timeline-top > span { white-space: normal; }
+  .aj-student-project-art { min-height: clamp(170px, 54vw, 220px); }
+  .aj-student-project-copy { padding: 17px 16px 18px; }
+  .aj-student-project-copy h3 { font-size: clamp(24px, 7vw, 28px); }
+  .aj-student-resume-fullwidth { grid-column: auto; }
+  .aj-student-resume-skill-columns { grid-template-columns: minmax(0, 1fr); }
+  .aj-student-interest-card { min-height: 0; }
+  .aj-student-fact { min-height: 82px; }
+}
+
+@media (max-width: 420px) {
+  .aj-student-hero h1 { font-size: clamp(35px, 9.3vw, 41px); }
+  .aj-student-hero .aj-hero-visual { min-height: 274px; }
+  .aj-student-hero .aj-photo-frame { height: 236px; }
+  .aj-student-hero .aj-note { max-width: 98px; padding: 8px 9px; font-size: 14px; }
+  .aj-student-hero .aj-currently-note { width: min(49%, 160px); min-width: 132px; padding: 9px 10px; font-size: 13px; }
+  .aj-student-hero-meta { gap: 6px; }
+  .aj-student-hero-meta span { font-size: 11px; }
+  .aj-student-timeline { padding-inline: 13px; }
+  .aj-student-entry-number { display: none; }
+  .aj-student-project-top { font-size: 9px; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .aj-student-project-card:hover { transform: translate(-2px, -3px); }
+}
+@media (hover: none), (pointer: coarse) {
+  .aj-student-project-card:hover { transform: none; box-shadow: 4px 4px 0 var(--aj-ink); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .aj-site-header,
+  .aj-nav-links,
+  .aj-project-filters button,
+  .aj-student-project-card { transition: none !important; }
+  .aj-project-filters button:hover,
+  .aj-student-project-card:hover { transform: none !important; }
 }
