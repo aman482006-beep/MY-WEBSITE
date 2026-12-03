@@ -46,6 +46,13 @@ const REVEAL_SELECTOR = [
   ".ce-desk-note",
   ".aj-resource-card",
   ".aj-resource-request",
+  ".aj-student-fact",
+  ".aj-student-education-card",
+  ".aj-student-timeline-item",
+  ".aj-student-project-card",
+  ".aj-student-skill-card",
+  ".aj-student-credentials-card",
+  ".aj-student-interest-card",
 ].join(",");
 
 export function MotionRoot({ children }: { children: ReactNode }) {
