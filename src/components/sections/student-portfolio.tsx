@@ -109,7 +109,11 @@ export function StudentPortfolioHome() {
                   <div className="aj-student-project-top"><span>PROJECT {project.number}</span><span>SELECTED WORK</span></div>
                   <h3>{project.name}</h3><p>{project.description}</p>
                   <div className="aj-project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-                  <a href={project.href} target={project.href.startsWith("http") ? "_blank" : undefined} rel={project.href.startsWith("http") ? "noopener noreferrer" : undefined}>{project.action} <span aria-hidden="true">↗</span></a>
+                  {project.href.startsWith("http") ? (
+                    <a href={project.href} target="_blank" rel="noopener noreferrer">{project.action} <span aria-hidden="true">↗</span></a>
+                  ) : (
+                    <Link href={project.href}>{project.action} <span aria-hidden="true">↗</span></Link>
+                  )}
                 </div>
               </article>
             ))}
