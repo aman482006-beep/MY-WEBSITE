@@ -4,11 +4,11 @@ import "./links.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Aman Jain — Find Me Online" },
-  description: "Follow Aman Jain across social platforms and explore his personal website and free resources.",
+  description: "Find Aman Jain online, explore his projects and book personalised 1:1 guidance for finance careers, resumes and CHRIST admission prep.",
   alternates: { canonical: "/links" },
   openGraph: {
     title: "Aman Jain — Find Me Online",
-    description: "Socials, personal website and free resources — all in one place.",
+    description: "Socials, projects and personalised 1:1 guidance — explore sessions and book with Aman Jain.",
     url: "https://amanmalu.me/links",
     siteName: "Aman Jain",
     type: "website",
