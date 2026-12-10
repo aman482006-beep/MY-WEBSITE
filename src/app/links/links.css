@@ -479,7 +479,7 @@ body:has(.aj-links-page) .aj-footer {
   .aj-links-section { margin-top: 25px; }
   .aj-links-section-heading { margin-bottom: 12px; }
   .aj-links-section-heading h2 { font-size: 26px; }
-  .aj-links-social-grid { gap: 11px; }
+  .aj-links-social-grid { grid-template-columns: 1fr; gap: 11px; }
   .aj-links-social {
     min-height: 85px;
     gap: 10px;
@@ -502,7 +502,7 @@ body:has(.aj-links-page) .aj-footer {
     flex-basis: 26px;
     font-size: 14px;
   }
-  .aj-links-explore-grid { gap: 11px; }
+  .aj-links-explore-grid { grid-template-columns: 1fr; gap: 11px; }
   .aj-links-explore {
     min-height: 92px;
     gap: 9px;
@@ -524,16 +524,16 @@ body:has(.aj-links-page) .aj-footer {
   .aj-links-hero { padding: 22px 17px; }
   .aj-links-hero h1 { font-size: 39px; }
   .aj-links-hero-art { width: 95px; flex-basis: 95px; margin-right: -7px; transform: scale(.72); }
-  .aj-links-social { gap: 8px; padding: 9px; }
-  .aj-links-social-logo { width: 39px; height: 39px; flex-basis: 39px; }
-  .aj-links-social-logo svg { width: 22px; height: 22px; }
-  .aj-links-link-copy strong { font-size: 12px; }
-  .aj-links-link-copy > span { font-size: 9px; }
-  .aj-links-arrow { width: 23px; height: 23px; flex-basis: 23px; }
-  .aj-links-explore { gap: 7px; padding: 8px; }
+  .aj-links-social { gap: 12px; padding: 11px 13px; }
+  .aj-links-social-logo { width: 46px; height: 46px; flex-basis: 46px; }
+  .aj-links-social-logo svg { width: 25px; height: 25px; }
+  .aj-links-link-copy strong { font-size: 15px; }
+  .aj-links-link-copy > span { font-size: 11px; }
+  .aj-links-arrow { width: 28px; height: 28px; flex-basis: 28px; }
+  .aj-links-explore { gap: 10px; padding: 10px 12px; }
   .aj-links-explore-logo,
-  .aj-links-explore-logo svg { width: 38px; height: 38px; flex-basis: 38px; }
-  .aj-links-explore .aj-links-link-copy strong { font-size: 11px; }
+  .aj-links-explore-logo svg { width: 46px; height: 46px; flex-basis: 46px; }
+  .aj-links-explore .aj-links-link-copy strong { font-size: 15px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
