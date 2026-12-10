@@ -164,15 +164,19 @@ export default function LinksPage() {
         </section>
 
 
-        <section className="aj-links-booking" aria-labelledby="aj-links-booking-heading">
-          <div className="aj-links-booking-copy">
-            <h2 id="aj-links-booking-heading">1:1 Sessions<span>.</span></h2>
-            <p>Finance careers, resumes & CHRIST prep.</p>
-          </div>
-          <a className="aj-links-booking-cta" href="https://topmate.io/aman.ja1n" target="_blank" rel="noopener noreferrer" aria-label="View 1:1 sessions on Topmate">
-            View sessions <span aria-hidden="true">↗</span>
-          </a>
-        </section>
+        <a className="aj-links-booking" href="https://topmate.io/aman.ja1n" target="_blank" rel="noopener noreferrer" aria-label="Explore 1:1 sessions on Topmate">
+          <span className="aj-links-booking-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M4.5 5.5h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4.5 3v-3h-3.5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/>
+              <path d="M8 10h8M8 13.5h5" fill="none" stroke="#2854e8" strokeWidth="1.8" strokeLinecap="round"/>
+            </svg>
+          </span>
+          <span className="aj-links-booking-copy">
+            <strong>1:1 Sessions</strong>
+            <span>Finance careers, resumes & CHRIST prep.</span>
+          </span>
+          <span className="aj-links-arrow" aria-hidden="true">↗</span>
+        </a>
 
         <section className="aj-links-section aj-links-section--explore" aria-labelledby="aj-links-explore-heading">
           <div className="aj-links-section-heading aj-links-section-heading--compact">
