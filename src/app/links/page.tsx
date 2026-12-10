@@ -4,11 +4,11 @@ import "./links.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Aman Jain — Find Me Online" },
-  description: "Find Aman Jain online, explore his projects and 1:1 sessions.",
+  description: "Aman Jain’s social links, website and free resources.",
   alternates: { canonical: "/links" },
   openGraph: {
     title: "Aman Jain — Find Me Online",
-    description: "Socials, projects and 1:1 sessions with Aman Jain.",
+    description: "Find Aman Jain’s socials, website and free resources.",
     url: "https://amanmalu.me/links",
     siteName: "Aman Jain",
     type: "website",
@@ -132,15 +132,14 @@ export default function LinksPage() {
       <div className="aj-links-shell">
         <div className="aj-links-topline">
           <span className="aj-links-wordmark"><span>AJ</span><i>.</i></span>
-          <span className="aj-links-topline-label">ONE PLACE. ALL MY LINKS.</span>
+          <span className="aj-links-topline-label">MY LINKS</span>
           <span className="aj-links-live"><i /> ONLINE</span>
         </div>
 
         <header className="aj-links-hero">
           <div className="aj-links-hero-copy">
-            <span className="aj-links-kicker"><i /> GOOD TO SEE YOU HERE</span>
             <h1>Aman Jain<span>.</span></h1>
-            <p>Find me around the internet.</p>
+            <p>Find me online.</p>
           </div>
           <div className="aj-links-hero-art" aria-hidden="true">
             <div className="aj-links-orbit aj-links-orbit--one" />
@@ -156,10 +155,8 @@ export default function LinksPage() {
         <section className="aj-links-section" aria-labelledby="aj-links-social-heading">
           <div className="aj-links-section-heading">
             <div>
-              <span className="aj-links-section-kicker">STAY IN THE LOOP</span>
               <h2 id="aj-links-social-heading">Socials<span>.</span></h2>
             </div>
-            <span className="aj-links-section-count">01 — 04</span>
           </div>
           <nav className="aj-links-social-grid" aria-label="Social media links">
             {socials.map((item) => <SocialCard key={item.kind} item={item} />)}
@@ -167,32 +164,20 @@ export default function LinksPage() {
         </section>
 
 
-        <section className="aj-links-booking" aria-labelledby="aj-links-booking-heading">
-          <div className="aj-links-booking-copy">
-            <h2 id="aj-links-booking-heading">1:1 Sessions<span>.</span></h2>
-            <p>Resume reviews, finance career guidance & CHRIST admission prep.</p>
-          </div>
-          <a className="aj-links-booking-cta" href="https://topmate.io/aman.ja1n" target="_blank" rel="noopener noreferrer">
-            Explore sessions <span aria-hidden="true">↗</span>
-          </a>
-        </section>
-
         <section className="aj-links-section aj-links-section--explore" aria-labelledby="aj-links-explore-heading">
           <div className="aj-links-section-heading aj-links-section-heading--compact">
             <div>
-              <span className="aj-links-section-kicker">MORE TO EXPLORE</span>
               <h2 id="aj-links-explore-heading">Explore<span>.</span></h2>
             </div>
-            <span className="aj-links-section-count">06 — 07</span>
           </div>
           <div className="aj-links-explore-grid">
-            <ExploreCard href="/" label="Personal Website" detail="My corner of the internet" kind="website" />
-            <ExploreCard href="/resources/" label="Free Resources" detail="Tools, templates & useful finds" kind="resources" />
+            <ExploreCard href="/" label="Personal Website" detail="About & projects" kind="website" />
+            <ExploreCard href="/resources/" label="Free Resources" detail="Free downloads" kind="resources" />
           </div>
         </section>
 
         <footer className="aj-links-footer">
-          <span>MADE WITH CURIOSITY</span>
+          <span>AMANMALU.ME</span>
           <span className="aj-links-footer-mark">AJ<i>.</i></span>
           <span>AMANMALU.ME/LINKS</span>
         </footer>
