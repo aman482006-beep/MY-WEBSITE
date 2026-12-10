@@ -4,11 +4,11 @@ import "./links.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Aman Jain — Find Me Online" },
-  description: "Find Aman Jain online, explore his projects and book personalised 1:1 guidance for finance careers, resumes and CHRIST admission prep.",
+  description: "Find Aman Jain online, explore his projects and 1:1 sessions.",
   alternates: { canonical: "/links" },
   openGraph: {
     title: "Aman Jain — Find Me Online",
-    description: "Socials, projects and personalised 1:1 guidance — explore sessions and book with Aman Jain.",
+    description: "Socials, projects and 1:1 sessions with Aman Jain.",
     url: "https://amanmalu.me/links",
     siteName: "Aman Jain",
     type: "website",
@@ -153,40 +153,6 @@ export default function LinksPage() {
           <span className="aj-links-hero-corner" aria-hidden="true">↗</span>
         </header>
 
-        <section className="aj-links-booking" aria-labelledby="aj-links-booking-heading">
-          <div className="aj-links-booking-top">
-            <div className="aj-links-booking-copy">
-              <span className="aj-links-section-kicker">YOUR NEXT STEP STARTS WITH A CONVERSATION</span>
-              <h2 id="aj-links-booking-heading">Let’s figure out<br /><em>what’s next for you.</em></h2>
-              <p>Confused about finance careers, your resume or the CHRIST selection process? Get practical, one-to-one guidance based on real student experience — focused on your questions and your next move.</p>
-              <a className="aj-links-booking-cta" href="https://topmate.io/aman.ja1n" target="_blank" rel="noopener noreferrer">
-                Find your session <span aria-hidden="true">↗</span>
-              </a>
-              <span className="aj-links-booking-note">Personalised 1:1 calls · Clear next steps · Student-friendly</span>
-            </div>
-            <div className="aj-links-booking-stamp" aria-hidden="true">
-              <span>LET'S</span><strong>TALK</strong><i>✳</i>
-            </div>
-          </div>
-          <div className="aj-links-booking-services" aria-label="Available consultation sessions">
-            <a href="https://topmate.io/aman.ja1n/2452350" target="_blank" rel="noopener noreferrer" className="aj-links-service">
-              <span className="aj-links-service-number">01</span>
-              <span className="aj-links-service-copy"><strong>Resume & LinkedIn Audit</strong><small>Make your profile clearer, sharper and more relevant for finance roles.</small><span className="aj-links-service-duration">30-minute 1:1 session</span></span>
-              <span className="aj-links-service-price">₹299 ↗</span>
-            </a>
-            <a href="https://topmate.io/aman.ja1n/2452358" target="_blank" rel="noopener noreferrer" className="aj-links-service">
-              <span className="aj-links-service-number">02</span>
-              <span className="aj-links-service-copy"><strong>CHRIST Admission Prep</strong><small>Understand the process, prepare your answers and walk in with a plan.</small><span className="aj-links-service-duration">45-minute 1:1 session</span></span>
-              <span className="aj-links-service-price">₹499 ↗</span>
-            </a>
-            <a href="https://topmate.io/aman.ja1n/2452268" target="_blank" rel="noopener noreferrer" className="aj-links-service">
-              <span className="aj-links-service-number">03</span>
-              <span className="aj-links-service-copy"><strong>Finance Career Roadmap</strong><small>Map out skills, certifications and practical steps towards your target role.</small><span className="aj-links-service-duration">45-minute 1:1 session</span></span>
-              <span className="aj-links-service-price">₹499 ↗</span>
-            </a>
-          </div>
-        </section>
-
         <section className="aj-links-section" aria-labelledby="aj-links-social-heading">
           <div className="aj-links-section-heading">
             <div>
@@ -200,6 +166,16 @@ export default function LinksPage() {
           </nav>
         </section>
 
+
+        <section className="aj-links-booking" aria-labelledby="aj-links-booking-heading">
+          <div className="aj-links-booking-copy">
+            <h2 id="aj-links-booking-heading">1:1 Sessions<span>.</span></h2>
+            <p>Resume reviews, finance career guidance & CHRIST admission prep.</p>
+          </div>
+          <a className="aj-links-booking-cta" href="https://topmate.io/aman.ja1n" target="_blank" rel="noopener noreferrer">
+            Explore sessions <span aria-hidden="true">↗</span>
+          </a>
+        </section>
 
         <section className="aj-links-section aj-links-section--explore" aria-labelledby="aj-links-explore-heading">
           <div className="aj-links-section-heading aj-links-section-heading--compact">
