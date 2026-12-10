@@ -3,7 +3,7 @@ import Link from "next/link";
 import "./links.css";
 
 export const metadata: Metadata = {
-  title: "Aman Jain — Find Me Online",
+  title: { absolute: "Aman Jain — Find Me Online" },
   description: "Follow Aman Jain across social platforms and explore his personal website and free resources.",
   alternates: { canonical: "/links" },
   openGraph: {
