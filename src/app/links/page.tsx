@@ -170,7 +170,7 @@ export default function LinksPage() {
           <div className="aj-links-section-heading aj-links-section-heading--compact">
             <div>
               <span className="aj-links-section-kicker">MORE TO EXPLORE</span>
-              <h2 id="aj-links-explore-heading">The other stuff<span>.</span></h2>
+              <h2 id="aj-links-explore-heading">Explore<span>.</span></h2>
             </div>
             <span className="aj-links-section-count">05 — 06</span>
           </div>
