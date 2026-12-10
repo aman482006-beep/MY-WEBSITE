@@ -669,3 +669,52 @@ body:has(.aj-links-page) .aj-footer {
   .aj-links-service-copy { flex: 1; }
   .aj-links-service-price { white-space: nowrap; }
 }
+
+
+/* Conversion refinement — align booking with the cobalt, butter-yellow and ink palette. */
+.aj-links-booking { margin-top: 27px; border-radius: 24px; box-shadow: 6px 6px 0 #171717; }
+.aj-links-booking-top {
+  position: relative; padding: 30px 34px 28px;
+  background: radial-gradient(circle at 88% 18%, rgba(255,255,255,.16) 0 2px, transparent 3px), linear-gradient(125deg, #fff2b9 0%, #ffed9b 100%);
+}
+.aj-links-booking-top::before { position: absolute; top: 0; bottom: 0; left: 0; width: 7px; background: #2854e8; content: ""; }
+.aj-links-booking-copy h2 { font-size: clamp(31px, 4.2vw, 43px); }
+.aj-links-booking-copy p { max-width: 610px; font-size: 13px; line-height: 1.65; }
+.aj-links-booking-cta { min-height: 47px; padding: 0 19px; border-radius: 11px; background: #2854e8; color: #fff; box-shadow: 3px 3px 0 #171717; }
+.aj-links-booking-cta:hover { background: #1d43c7; }
+.aj-links-booking-note { color: #575044; }
+.aj-links-booking-stamp { width: 124px; height: 124px; flex-basis: 124px; background: #2854e8; color: #fff2b5; transform: rotate(8deg); }
+.aj-links-booking-stamp i { color: #ffe34f; }
+.aj-links-booking-services { gap: 0; padding: 13px; background: #fff; }
+.aj-links-service {
+  position: relative; min-height: 170px; gap: 10px; padding: 15px 14px;
+  border: 1.5px solid rgba(23,23,23,.16); border-radius: 14px; background: #fff;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+.aj-links-service + .aj-links-service { margin-left: 10px; border-left: 1.5px solid rgba(23,23,23,.16); }
+.aj-links-service:hover { z-index: 1; transform: translateY(-3px); border-color: #2854e8; background: #fffdf4; box-shadow: 0 4px 0 rgba(40,84,232,.18); }
+.aj-links-service-number { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: 9px; background: #eaf0ff; color: #2854e8; font-size: 10px; }
+.aj-links-service-copy { gap: 7px; }
+.aj-links-service-copy strong { font-size: 14px; line-height: 1.25; }
+.aj-links-service-copy small { font-size: 11px; line-height: 1.5; }
+.aj-links-service-duration { color: #777064; font-size: 9px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.aj-links-service-price { display: inline-flex; align-items: center; gap: 5px; margin-top: auto; padding: 7px 10px; border-radius: 8px; background: #ffe34f; font-size: 12px; }
+.aj-links-booking-cta:focus-visible, .aj-links-service:focus-visible { outline: 3px solid #2854e8; outline-offset: 4px; }
+@media (max-width: 680px) {
+  .aj-links-booking { margin-top: 23px; }
+  .aj-links-booking-top { padding: 22px 18px 21px 22px; }
+  .aj-links-booking-copy h2 { font-size: clamp(26px, 7vw, 34px); }
+  .aj-links-booking-stamp { width: 76px; height: 76px; flex-basis: 76px; }
+  .aj-links-booking-stamp span { font-size: 7px; }
+  .aj-links-booking-stamp strong { font-size: 17px; }
+  .aj-links-booking-stamp i { font-size: 11px; }
+  .aj-links-booking-services { grid-template-columns: 1fr; padding: 10px; gap: 9px; }
+  .aj-links-service { min-height: 0; flex-direction: row; align-items: center; gap: 10px; padding: 12px; }
+  .aj-links-service + .aj-links-service { margin-left: 0; border-top: 1.5px solid rgba(23,23,23,.16); border-left: 1.5px solid rgba(23,23,23,.16); }
+  .aj-links-service-number { width: 25px; height: 25px; flex: 0 0 25px; }
+  .aj-links-service-copy { flex: 1; }
+  .aj-links-service-copy strong { font-size: 13px; }
+  .aj-links-service-copy small { font-size: 10px; }
+  .aj-links-service-duration { font-size: 8px; }
+  .aj-links-service-price { white-space: nowrap; }
+}
