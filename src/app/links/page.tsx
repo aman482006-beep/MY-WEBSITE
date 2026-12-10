@@ -171,17 +171,17 @@ export default function LinksPage() {
           <div className="aj-links-booking-services" aria-label="Available consultation sessions">
             <a href="https://topmate.io/aman.ja1n/2452350" target="_blank" rel="noopener noreferrer" className="aj-links-service">
               <span className="aj-links-service-number">01</span>
-              <span className="aj-links-service-copy"><strong>Resume & LinkedIn Audit</strong><small>Make your profile clearer, sharper and more relevant for finance roles.</small><span className="aj-links-service-duration">1:1 session</span></span>
+              <span className="aj-links-service-copy"><strong>Resume & LinkedIn Audit</strong><small>Make your profile clearer, sharper and more relevant for finance roles.</small><span className="aj-links-service-duration">30-minute 1:1 session</span></span>
               <span className="aj-links-service-price">₹299 ↗</span>
             </a>
             <a href="https://topmate.io/aman.ja1n/2452358" target="_blank" rel="noopener noreferrer" className="aj-links-service">
               <span className="aj-links-service-number">02</span>
-              <span className="aj-links-service-copy"><strong>CHRIST Admission Prep</strong><small>Understand the process, prepare your answers and walk in with a plan.</small></span>
+              <span className="aj-links-service-copy"><strong>CHRIST Admission Prep</strong><small>Understand the process, prepare your answers and walk in with a plan.</small><span className="aj-links-service-duration">45-minute 1:1 session</span></span>
               <span className="aj-links-service-price">₹499 ↗</span>
             </a>
             <a href="https://topmate.io/aman.ja1n/2452268" target="_blank" rel="noopener noreferrer" className="aj-links-service">
               <span className="aj-links-service-number">03</span>
-              <span className="aj-links-service-copy"><strong>Finance Career Roadmap</strong><small>Map out skills, certifications and practical steps towards your target role.</small></span>
+              <span className="aj-links-service-copy"><strong>Finance Career Roadmap</strong><small>Map out skills, certifications and practical steps towards your target role.</small><span className="aj-links-service-duration">45-minute 1:1 session</span></span>
               <span className="aj-links-service-price">₹499 ↗</span>
             </a>
           </div>
