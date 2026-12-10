@@ -4,11 +4,11 @@ import "./links.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Aman Jain — Find Me Online" },
-  description: "Aman Jain’s social links, website and free resources.",
+  description: "Aman Jain’s social links, website, free resources and 1:1 sessions.",
   alternates: { canonical: "/links" },
   openGraph: {
     title: "Aman Jain — Find Me Online",
-    description: "Find Aman Jain’s socials, website and free resources.",
+    description: "Find Aman Jain’s socials, website, free resources and 1:1 sessions.",
     url: "https://amanmalu.me/links",
     siteName: "Aman Jain",
     type: "website",
@@ -163,6 +163,16 @@ export default function LinksPage() {
           </nav>
         </section>
 
+
+        <section className="aj-links-booking" aria-labelledby="aj-links-booking-heading">
+          <div className="aj-links-booking-copy">
+            <h2 id="aj-links-booking-heading">1:1 Sessions<span>.</span></h2>
+            <p>Finance careers, resumes & CHRIST prep.</p>
+          </div>
+          <a className="aj-links-booking-cta" href="https://topmate.io/aman.ja1n" target="_blank" rel="noopener noreferrer" aria-label="View 1:1 sessions on Topmate">
+            View sessions <span aria-hidden="true">↗</span>
+          </a>
+        </section>
 
         <section className="aj-links-section aj-links-section--explore" aria-labelledby="aj-links-explore-heading">
           <div className="aj-links-section-heading aj-links-section-heading--compact">
