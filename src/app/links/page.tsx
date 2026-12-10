@@ -166,13 +166,48 @@ export default function LinksPage() {
           </nav>
         </section>
 
+
+        <section className="aj-links-booking" aria-labelledby="aj-links-booking-heading">
+          <div className="aj-links-booking-top">
+            <div className="aj-links-booking-copy">
+              <span className="aj-links-section-kicker">LET'S MAKE YOUR NEXT MOVE</span>
+              <h2 id="aj-links-booking-heading">Need a little<br /><em>personalised guidance?</em></h2>
+              <p>Whether you're preparing for CHRIST, improving your finance profile or figuring out your next career step — let's work through it together.</p>
+              <a className="aj-links-booking-cta" href="https://topmate.io/aman.ja1n" target="_blank" rel="noopener noreferrer">
+                Explore sessions & book <span aria-hidden="true">↗</span>
+              </a>
+              <span className="aj-links-booking-note">1:1 sessions · Practical advice · No unnecessary gyaan</span>
+            </div>
+            <div className="aj-links-booking-stamp" aria-hidden="true">
+              <span>LET'S</span><strong>TALK</strong><i>✳</i>
+            </div>
+          </div>
+          <div className="aj-links-booking-services" aria-label="Available consultation sessions">
+            <a href="https://topmate.io/aman.ja1n/2452350" target="_blank" rel="noopener noreferrer" className="aj-links-service">
+              <span className="aj-links-service-number">01</span>
+              <span className="aj-links-service-copy"><strong>Resume & LinkedIn Audit</strong><small>Get actionable feedback on your finance profile · 30 min</small></span>
+              <span className="aj-links-service-price">₹299 ↗</span>
+            </a>
+            <a href="https://topmate.io/aman.ja1n/2452358" target="_blank" rel="noopener noreferrer" className="aj-links-service">
+              <span className="aj-links-service-number">02</span>
+              <span className="aj-links-service-copy"><strong>CHRIST Admission Prep</strong><small>Prepare confidently for the selection process · 45 min</small></span>
+              <span className="aj-links-service-price">₹499 ↗</span>
+            </a>
+            <a href="https://topmate.io/aman.ja1n/2452268" target="_blank" rel="noopener noreferrer" className="aj-links-service">
+              <span className="aj-links-service-number">03</span>
+              <span className="aj-links-service-copy"><strong>Finance Career Roadmap</strong><small>Get clarity on courses, skills and your next steps · 45 min</small></span>
+              <span className="aj-links-service-price">₹499 ↗</span>
+            </a>
+          </div>
+        </section>
+
         <section className="aj-links-section aj-links-section--explore" aria-labelledby="aj-links-explore-heading">
           <div className="aj-links-section-heading aj-links-section-heading--compact">
             <div>
               <span className="aj-links-section-kicker">MORE TO EXPLORE</span>
               <h2 id="aj-links-explore-heading">Explore<span>.</span></h2>
             </div>
-            <span className="aj-links-section-count">05 — 06</span>
+            <span className="aj-links-section-count">08 — 09</span>
           </div>
           <div className="aj-links-explore-grid">
             <ExploreCard href="/" label="Personal Website" detail="My corner of the internet" kind="website" />
