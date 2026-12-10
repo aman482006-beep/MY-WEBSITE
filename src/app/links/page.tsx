@@ -94,7 +94,7 @@ function ExploreIcon({ kind }: { kind: "website" | "resources" }) {
   );
 }
 
-function SocialCard({ item, index }: { item: Social; index: number }) {
+function SocialCard({ item }: { item: Social }) {
   return (
     <a
       className={`aj-links-social aj-links-social--${item.kind}`}
@@ -102,7 +102,6 @@ function SocialCard({ item, index }: { item: Social; index: number }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`${item.label} — ${item.handle}`}
-      style={{ ["--card-index" as string]: index }}
     >
       <span className="aj-links-social-logo"><BrandIcon kind={item.kind} /></span>
       <span className="aj-links-link-copy">
@@ -163,7 +162,7 @@ export default function LinksPage() {
             <span className="aj-links-section-count">01 — 04</span>
           </div>
           <nav className="aj-links-social-grid" aria-label="Social media links">
-            {socials.map((item, index) => <SocialCard key={item.kind} item={item} index={index} />)}
+            {socials.map((item) => <SocialCard key={item.kind} item={item} />)}
           </nav>
         </section>
 
