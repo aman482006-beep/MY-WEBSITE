@@ -1,0 +1,300 @@
+/* Standalone links page — shares the Paper Pop palette without entering the portfolio navigation. */
+body:has(.aj-links-page) {
+  min-height: 100%;
+  background: var(--aj-paper);
+  color: var(--aj-ink);
+}
+
+body:has(.aj-links-page) .aj-site-header,
+body:has(.aj-links-page) .aj-footer {
+  display: none !important;
+}
+
+.site-main:has(.aj-links-page) {
+  min-height: 100svh;
+}
+
+.aj-links-page {
+  display: flex;
+  min-height: 100svh;
+  justify-content: center;
+  padding: clamp(42px, 7.5vh, 78px) 18px 28px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 220, 189, .44), transparent 42%),
+    var(--aj-paper);
+}
+
+.aj-links-shell {
+  width: min(100%, 560px);
+  margin: 0 auto;
+}
+
+.aj-links-profile {
+  margin: 0 auto 27px;
+  text-align: center;
+}
+
+.aj-links-avatar {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  margin: 0 auto 14px;
+  border: 1.5px solid var(--aj-ink);
+  border-radius: 50%;
+  background: var(--aj-orange);
+  box-shadow: 4px 4px 0 var(--aj-ink);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 31px;
+  font-weight: 700;
+  letter-spacing: -.09em;
+  line-height: 1;
+}
+
+.aj-links-avatar span {
+  color: var(--aj-ink);
+}
+
+.aj-links-handle {
+  margin: 0 0 5px;
+  color: var(--aj-orange-dark);
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.aj-links-profile h1 {
+  margin: 0;
+  color: var(--aj-ink);
+  font-family: var(--font-display);
+  font-size: clamp(38px, 7vw, 48px);
+  font-weight: 600;
+  letter-spacing: -.055em;
+  line-height: 1.04;
+}
+
+.aj-links-intro {
+  max-width: 390px;
+  margin: 9px auto 0;
+  color: var(--aj-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.aj-links-list {
+  display: grid;
+  gap: 11px;
+}
+
+.aj-links-card {
+  display: flex;
+  min-width: 0;
+  min-height: 78px;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 15px;
+  border: 1.5px solid var(--aj-ink);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .88);
+  box-shadow: 3px 3px 0 var(--aj-ink);
+  color: var(--aj-ink);
+  text-align: left;
+  text-decoration: none;
+  transition: transform 180ms var(--aj-ease), box-shadow 180ms ease, background 180ms ease;
+}
+
+.aj-links-card:hover {
+  transform: translate(-1px, -2px);
+  box-shadow: 5px 5px 0 var(--aj-ink);
+  background: #fff;
+}
+
+.aj-links-card:focus-visible {
+  outline: 3px solid var(--aj-orange);
+  outline-offset: 4px;
+}
+
+.aj-links-icon {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  flex: 0 0 47px;
+  place-items: center;
+  border: 1px solid rgba(32, 35, 43, .12);
+  border-radius: 13px;
+  background: var(--aj-paper-alt);
+  color: var(--aj-ink);
+}
+
+.aj-links-icon svg {
+  display: block;
+  width: 23px;
+  height: 23px;
+  fill: currentColor;
+}
+
+.aj-links-icon--instagram { color: #E4405F; background: #FFF0F2; }
+.aj-links-icon--youtube { color: #FF0033; background: #FFF0F0; }
+.aj-links-icon--linkedin { color: #0A66C2; background: #EDF5FF; }
+.aj-links-icon--github { color: #181717; background: #F0F0F0; }
+.aj-links-icon--home { color: #9B451F; background: #FFF0E3; }
+.aj-links-icon--book { color: #A94724; background: #FFE6D5; }
+.aj-links-icon--mail { color: #3D6477; background: #EAF4FF; }
+
+.aj-links-icon--home svg,
+.aj-links-icon--book svg,
+.aj-links-icon--mail svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.aj-links-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.aj-links-copy strong {
+  color: var(--aj-ink);
+  font-size: 15px;
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+.aj-links-copy > span:last-child {
+  overflow-wrap: anywhere;
+  color: var(--aj-muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.aj-links-eyebrow {
+  margin-bottom: 1px;
+  color: #A94724;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .13em;
+  line-height: 1.3;
+}
+
+.aj-links-arrow {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  flex: 0 0 31px;
+  place-items: center;
+  border: 1px solid var(--aj-line);
+  border-radius: 50%;
+  color: var(--aj-orange-dark);
+  font-size: 17px;
+  line-height: 1;
+  transition: transform 180ms var(--aj-ease), background 180ms ease, color 180ms ease;
+}
+
+.aj-links-card:hover .aj-links-arrow {
+  transform: translate(2px, -2px);
+  border-color: var(--aj-orange);
+  background: var(--aj-orange);
+  color: #fff;
+}
+
+.aj-links-card--featured {
+  background: #FFF0E3;
+}
+
+.aj-links-card--featured .aj-links-icon {
+  border-color: rgba(193, 59, 25, .15);
+}
+
+.aj-links-signoff {
+  margin: 25px 0 0;
+  color: #8B8882;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .13em;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .aj-links-page {
+    padding: 34px 16px 24px;
+  }
+
+  .aj-links-profile {
+    margin-bottom: 23px;
+  }
+
+  .aj-links-avatar {
+    width: 68px;
+    height: 68px;
+    margin-bottom: 12px;
+    font-size: 28px;
+  }
+
+  .aj-links-profile h1 {
+    font-size: 39px;
+  }
+
+  .aj-links-intro {
+    max-width: 310px;
+    font-size: 13px;
+  }
+
+  .aj-links-list {
+    gap: 10px;
+  }
+
+  .aj-links-card {
+    min-height: 74px;
+    gap: 11px;
+    padding: 10px 11px;
+    border-radius: 14px;
+  }
+
+  .aj-links-icon {
+    width: 43px;
+    height: 43px;
+    flex-basis: 43px;
+    border-radius: 12px;
+  }
+
+  .aj-links-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .aj-links-copy strong {
+    font-size: 14px;
+  }
+
+  .aj-links-copy > span:last-child {
+    font-size: 11px;
+  }
+
+  .aj-links-arrow {
+    width: 28px;
+    height: 28px;
+    flex-basis: 28px;
+  }
+}
+
+@media (max-width: 340px) {
+  .aj-links-page { padding-inline: 12px; }
+  .aj-links-card { gap: 9px; padding-inline: 9px; }
+  .aj-links-icon { width: 39px; height: 39px; flex-basis: 39px; }
+  .aj-links-arrow { width: 25px; height: 25px; flex-basis: 25px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aj-links-card,
+  .aj-links-arrow { transition: none; }
+  .aj-links-card:hover,
+  .aj-links-card:hover .aj-links-arrow { transform: none; }
+}
