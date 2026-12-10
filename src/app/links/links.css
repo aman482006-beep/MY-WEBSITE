@@ -547,3 +547,82 @@ body:has(.aj-links-page) .aj-footer {
   .aj-links-social:active,
   .aj-links-explore:active { transform: none; }
 }
+
+/* Compact Topmate link — keep the option visible without a services grid. */
+.aj-links-booking {
+  display: flex;
+  min-height: 82px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 25px;
+  padding: 13px 17px;
+  border: 2.5px solid #171717;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 4px 4px 0 #171717;
+}
+.aj-links-booking-copy { min-width: 0; }
+.aj-links-booking-copy h2 {
+  margin: 0 0 4px;
+  color: #171717;
+  font-size: 19px;
+  font-weight: 1000;
+  letter-spacing: -.055em;
+  line-height: 1.1;
+}
+.aj-links-booking-copy h2 span { color: #2854e8; }
+.aj-links-booking-copy p {
+  margin: 0;
+  color: #686052;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.aj-links-booking-cta {
+  display: inline-flex;
+  min-height: 36px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  border: 2px solid #171717;
+  border-radius: 10px;
+  background: #ffe34f;
+  box-shadow: 2px 2px 0 #171717;
+  color: #171717;
+  font-size: 11px;
+  font-weight: 950;
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.aj-links-booking-cta:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 #171717;
+}
+.aj-links-booking-cta:focus-visible {
+  outline: 3px solid #2854e8;
+  outline-offset: 4px;
+}
+@media (max-width: 680px) {
+  .aj-links-booking {
+    min-height: 0;
+    gap: 10px;
+    margin-top: 22px;
+    padding: 12px;
+    border-radius: 14px;
+  }
+  .aj-links-booking-copy h2 { font-size: 16px; }
+  .aj-links-booking-copy p { font-size: 9px; }
+  .aj-links-booking-cta {
+    min-height: 33px;
+    gap: 6px;
+    padding: 0 8px;
+    border-radius: 8px;
+    font-size: 9px;
+  }
+}
+@media (max-width: 390px) {
+  .aj-links-booking { align-items: flex-start; flex-direction: column; }
+  .aj-links-booking-cta { align-self: flex-start; }
+}
